@@ -57,7 +57,7 @@ export default function AddForm() {
     return (
         <div>
             <h1 className="headline">
-                Add <span>Note</span>
+                Add <span>Notes</span>
             </h1>
             <form className="note-form" onSubmit={submitHandler}>
                 <input
